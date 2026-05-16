@@ -15,7 +15,7 @@ int potValueA = 0;
 const int potPinB = A4;  
 int potValueB = 0;
 const int potPinC = A5;  
-int potValueB = 0;
+int potValueC = 0;
 
 JoystickExtension_ Joystick;
 
@@ -39,7 +39,7 @@ void loop() {
 
   potValueA = analogRead(potPinA);
   potValueB = analogRead(potPinB);
-  potValueB = analogRead(potPinB);
+  potValueC = analogRead(potPinC);
 
   
   Joystick.setXAxis(potValueX);
@@ -48,7 +48,7 @@ void loop() {
 
   Joystick.setAAxis(potValueA);
   Joystick.setBAxis(potValueB);
-  Joystick.setBAxis(potValueB);
+  Joystick.setCAxis(potValueC);
 
   delay(10);
 }
